@@ -1,0 +1,10 @@
+0 vehicles
+1 stairs
+2 tabel
+3 pothole
+4 obstacles
+5 plant
+6 garbage bin
+7 fence
+8 door
+9 chair
